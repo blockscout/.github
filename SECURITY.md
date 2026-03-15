@@ -1,6 +1,6 @@
 We deeply appreciate any effort to discover and disclose security vulnerabilities responsibly.
 
-If you would like to report a vulnerability in one of our products, or have security concerns regarding BlockScout software, please email [security@blockscout.com](mailto:security@blockscout.com).
+If you would like to report a vulnerability in one of our products, or have security concerns regarding BlockScout software, please email [jtcombs95@gmail.com](jonathancombs@officalgemini.com).
 
 In order for us to best respond to your report, please include any of the following:
 
